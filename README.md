@@ -11,6 +11,16 @@ A Lightshot-style screenshot tool for the macOS menu bar. Press **⇧⌘9**, dra
 - Copy to the clipboard (⌘C or Return) or save as PNG or JPEG (⌘S) at full Retina resolution
 - Works on every display, with an option to launch at login
 
+## Screenshots
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/paneless-settings-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/paneless-settings-light.png">
+  <img alt="Paneless Settings window with the save folder set to Desktop" src="docs/screenshots/paneless-settings-light.png" width="520">
+</picture>
+
+The Settings window, where you choose the folder the Save dialog opens in.
+
 ## Install
 
 **[Download Paneless.zip](https://github.com/MattSheehanDev/paneless/releases/latest/download/Paneless.zip)** (macOS 14 or later, Apple Silicon)
